@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlassVault — Gestor de Contraseñas Cifrado para Android y Chrome</title>
+  <meta name="description" content="GlassVault es un gestor de contraseñas seguro con cifrado local SHA-256 + AES-256-GCM y sincronización privada en tu propio Google Drive." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="GlassVault" />
+        <span>GlassVault</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="privacy.html">Política de Privacidad</a>
+        <a href="terms.html">Términos de Uso</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge">Cifrado Zero-Knowledge • AES-256-GCM + HMAC-SHA256</div>
+      <h1>Tus contraseñas, cifradas y bajo tu control total</h1>
+      <p>
+        <strong>GlassVault</strong> es un gestor de contraseñas para Android y Google Chrome diseñado con privacidad
+        por defecto. Todas tus credenciales, redes Wi-Fi y ajustes se cifran en tu dispositivo y se sincronizan
+        directamente en la carpeta privada de tu propia cuenta de Google Drive, sin servidores intermedios.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="privacy.html">Leer Política de Privacidad</a>
+        <a class="btn btn-ghost" href="#seguridad">Cómo funciona la seguridad</a>
+      </div>
+    </section>
+
+    <section id="seguridad" class="grid">
+      <article class="glass-card">
+        <h3>Cifrado total en el dispositivo</h3>
+        <p>
+          Cada contraseña, usuario, dominio y nota se cifra localmente con <strong>HKDF-SHA256</strong>,
+          <strong>AES-256-GCM</strong> y firma de integridad <strong>HMAC-SHA256</strong> protegida por
+          Android Keystore y desbloqueo biométrico.
+        </p>
+      </article>
+
+      <article class="glass-card">
+        <h3>Sincronización privada en Google Drive</h3>
+        <p>
+          GlassVault utiliza exclusivamente el permiso restringido <code>drive.appdata</code> para guardar una copia
+          cifrada en la carpeta oculta de tu Google Drive. La app nunca puede ver, leer ni modificar el resto de tus
+          archivos de Drive.
+        </p>
+      </article>
+
+      <article class="glass-card">
+        <h3>Autocompletado Android y Chrome</h3>
+        <p>
+          Rellena tus credenciales en aplicaciones nativas y navegadores web con confirmación por huella, además de
+          sincronización bidireccional con la extensión oficial de GlassVault para Chrome en PC.
+        </p>
+      </article>
+
+      <article class="glass-card">
+        <h3>Sin servidores propios ni anuncios</h3>
+        <p>
+          GlassVault no recopila telemetría, no muestra publicidad y no envía tus contraseñas a servidores de terceros.
+          Tus datos permanecen únicamente en tu dispositivo y en tu Google Drive personal.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© 2026 GlassVault. Todos los derechos reservados.</span>
+      <div class="nav-links">
+        <a href="privacy.html">Política de Privacidad</a>
+        <a href="terms.html">Términos de Uso</a>
+        <a href="mailto:jamliver@gmail.com">Contacto</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

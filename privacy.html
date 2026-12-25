@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — GlassVault</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="GlassVault" />
+        <span>GlassVault</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="privacy.html" class="active">Política de Privacidad</a>
+        <a href="terms.html">Términos de Uso</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container doc-wrap">
+    <article class="doc-card">
+      <h1>Política de Privacidad de GlassVault</h1>
+      <p class="doc-meta">Última actualización: 25 de diciembre de 2026</p>
+
+      <p>
+        En <strong>GlassVault</strong> nos tomamos la privacidad y la seguridad de tus credenciales como máxima prioridad.
+        Esta Política de Privacidad explica qué datos utiliza la aplicación Android <strong>GlassVault</strong>
+        (<code>com.glassvault.app</code>) y su extensión complementaria para Google Chrome, cómo se protegen y qué
+        permisos de Google se solicitan.
+      </p>
+
+      <h2>1. Datos que almacena la aplicación</h2>
+      <p>
+        GlassVault guarda únicamente la información que tú decides introducir o importar en tu bóveda personal:
+        títulos, nombres de usuario o correos electrónicos, contraseñas, dominios web, identificadores de aplicaciones,
+        credenciales Wi-Fi, notas y preferencias de configuración de la app.
+      </p>
+      <p>
+        <strong>No disponemos de servidores propios.</strong> Todos los datos se almacenan localmente en tu dispositivo
+        cifrados mediante <strong>HKDF-SHA256 + AES-256-GCM + HMAC-SHA256</strong> y protegidos por
+        <strong>Android Keystore</strong>.
+      </p>
+
+      <h2>2. Uso de Google Drive y permisos de Google (OAuth 2.0)</h2>
+      <p>
+        De forma opcional, puedes conectar tu cuenta de Google para sincronizar tus contraseñas entre tus dispositivos y
+        realizar copias de seguridad automáticas diarias. Para ello, GlassVault solicita únicamente el siguiente permiso
+        de la API de Google:
+      </p>
+      <ul>
+        <li>
+          <code>https://www.googleapis.com/auth/drive.appdata</code>: permite crear, leer y actualizar únicamente los
+          archivos cifrados de GlassVault dentro de la carpeta oculta y privada de la aplicación en tu propio Google Drive.
+        </li>
+      </ul>
+      <p>
+        GlassVault <strong>no tiene acceso</strong> a ningún otro archivo, carpeta, documento o foto de tu Google Drive.
+        Además, el archivo de copia de seguridad se cifra en tu dispositivo (PBKDF2-HMAC-SHA256 + AES-256-GCM + HMAC-SHA256)
+        antes de enviarse a Google Drive.
+      </p>
+
+      <div class="highlight-box">
+        <strong>Cumplimiento de la Política de Datos de Usuario de los Servicios de API de Google (Limited Use):</strong><br />
+        El uso y la transferencia de información recibida de las APIs de Google por parte de GlassVault cumple
+        estrictamente con la
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
+          Política de Datos de Usuario de los Servicios de API de Google
+        </a>, incluidos los requisitos de <strong>Uso Limitado (Limited Use)</strong>. Los datos obtenidos mediante las
+        APIs de Google nunca se venden, nunca se comparten con terceros y nunca se utilizan con fines publicitarios ni
+        para entrenar modelos de inteligencia artificial.
+      </div>
+
+      <h2>3. Comprobación opcional de filtraciones (Dark Web)</h2>
+      <p>
+        Si ejecutas el análisis de contraseñas filtradas, GlassVault utiliza el protocolo de privacidad
+        <strong>k-Anonymity</strong>: calcula el hash SHA-1 de la contraseña en tu dispositivo y envía únicamente los
+        primeros 5 caracteres del hash a la API pública de Have I Been Pwned. Tu contraseña real nunca sale de tu dispositivo.
+      </p>
+
+      <h2>4. Compartición de datos con terceros</h2>
+      <p>
+        GlassVault no vende, alquila ni comparte tus datos personales ni tus credenciales con terceros. La aplicación no
+        contiene anuncios, rastreadores publicitarios ni SDKs de analítica de terceros.
+      </p>
+
+      <h2>5. Conservación y eliminación de datos</h2>
+      <ul>
+        <li>
+          <strong>En tu dispositivo:</strong> puedes eliminar cualquier credencial individualmente o borrar todos los
+          datos desinstalando la aplicación.
+        </li>
+        <li>
+          <strong>En Google Drive:</strong> puedes revocar el acceso de GlassVault y eliminar los datos de la aplicación
+          en cualquier momento desde los ajustes de tu cuenta de Google
+          (<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>
+          y Google Drive → Configuración → Administrar aplicaciones).
+        </li>
+      </ul>
+
+      <h2>6. Contacto</h2>
+      <p>
+        Si tienes preguntas sobre esta Política de Privacidad o sobre el funcionamiento de GlassVault, puedes contactar
+        con el desarrollador en: <a href="mailto:jamliver@gmail.com">jamliver@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© 2026 GlassVault.</span>
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="terms.html">Términos de Uso</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
